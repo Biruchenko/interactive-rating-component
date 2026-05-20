@@ -1,0 +1,15 @@
+:root {
+  /* === Colors === */
+  --white-color: #fff;
+  --black-color: #000;
+  --grey-950-color: #131518;
+  --grey-900-color: #262e38;
+  --grey-500-color: #969fad;
+  --orange-500-color: #fc7614;
+  --gradient-1-color: radial-gradient(98.96% 98.96% at 50% 0%, #232a34 0%, #181e27 100%);
+  /* === Typography === */
+  --font-main: "Overpass", sans-serif;
+  /* === Other === */
+  --card-border-radius: clamp(0.938rem, calc(0.043rem + 3.817vw), 1.875rem); /* min: 15px, max: 30px */
+  --transition: all 0.4s;
+}

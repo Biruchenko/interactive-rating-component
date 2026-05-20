@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+		<link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+		<title>Frontend Mentor | Interactive rating component</title>
+		<link rel="stylesheet" href="./assets/styles/styles.css">
+		<script src="./assets/scripts/script.js" defer></script>
+	</head>
+	<body>
+		<div class="wrapper">
+			<header>
+				<h1 class="sr-only">Simple interactive rating component</h1>
+			</header>
+			<main>
+				<!-- Rating state start -->
+				<section class="rating padding-block">
+					<div class="rating__container">
+						<div class="rating__wrapper card flex-column flex-column--big">
+							<figure class="rating__icon circle circle--small">
+								<img src="./assets/images/icon-star.svg" alt>
+							</figure>
+							<div class="rating__body flex-column flex-column--small">
+								<h2 class="rating__title title">
+									How did we do?
+								</h2>
+								<div class="rating__text">
+									<p>
+										Please let us know how we did with your support request. All feedback is appreciated
+										to help us improve our offering!
+									</p>
+								</div>
+								<div class="rating__items flex-row" role="radiogroup">
+									<button type="button" class="rating__item circle circle--big" role="radio" aria-checked="false" aria-label="1 point">1</button>
+									<button type="button" class="rating__item circle circle--big" role="radio" aria-checked="false" aria-label="2 points">2</button>
+									<button type="button" class="rating__item circle circle--big" role="radio" aria-checked="false" aria-label="3 points">3</button>
+									<button type="button" class="rating__item circle circle--big" role="radio" aria-checked="false" aria-label="4 points">4</button>
+									<button type="button" class="rating__item circle circle--big" role="radio" aria-checked="false" aria-label="5 points">5</button>
+								</div>
+							</div>
+							<button type="button" class="rating__button button">Submit</button>
+						</div>
+					</div>
+				</section>
+				<!-- Rating state end -->
+				<!-- Thank you state start -->
+				<section class="thanks padding-block hidden">
+					<div class="thanks__container">
+						<div class="thanks__wrapper card flex-column flex-column--big">
+							<figure class="thanks__image">
+								<img src="./assets/images/illustration-thank-you.svg" alt="Credit card and payment terminal">
+							</figure>
+							<div class="thanks__result">
+								You selected <span class="thanks__result-selected">4</span> out of 5
+							</div>
+							<div class="thanks__body flex-column flex-column--small">
+								<h2 class="thanks__title title">Thank you!</h2>
+								<div class="thanks__text">
+									<p>
+										We appreciate you taking the time to give a rating. If you ever need more support,
+										don’t hesitate to get in touch!
+									</p>
+								</div>
+							</div>
+						</div>
+					</div>
+				</section>
+				<!-- Thank you state end -->
+			</main>
+			<footer class="attribution">
+				Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+			</footer>
+		</div>
+
+	</body>
+</html>
