@@ -17,13 +17,15 @@ A responsive Interactive rating component challenge, where users can:
 
 ### Links
 
+- https://biruchenko.github.io/interactive-rating-component/
+
 ### Built with
 
 ### Built with
 
 - Semantic HTML5
 - SCSS (Sass) — compiled to CSS
-- Flexbox & CSS Grid
+- Flexbox
 - Vanilla JavaScript (DOM manipulation)
 
 ## Acknowledgments
